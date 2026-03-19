@@ -1,0 +1,181 @@
+
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #020617, #0f172a);
+  color: white;
+  padding: 20px;
+  box-shadow: 4px 0 10px rgba(0,0,0,0.2);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin: 10px 0;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+  background: #1e293b;
+}
+
+.sidebar li:hover {
+  background: #38bdf8;
+  color: black;
+  transform: translateX(5px);
+}
+
+/* MAIN CONTENT */
+.main {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* HEADINGS */
+h2 {
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  position: relative;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 5px;
+  background: #38bdf8;
+  border-radius: 10px 0 0 10px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* INPUTS */
+input, select, textarea {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 260px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 5px #38bdf8;
+}
+
+/* BUTTONS */
+button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #0284c7, #0ea5e9);
+}
+
+/* TABLE */
+table {
+  margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th {
+  background: #0f172a;
+  color: white;
+  text-align: left;
+}
+
+td, th {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover {
+  background: #f1f5f9;
+}
+
+/* STATUS COLORS */
+.pending {
+  color: orange;
+  font-weight: bold;
+}
+
+.approved {
+  color: green;
+  font-weight: bold;
+}
+
+.rejected {
+  color: red;
+  font-weight: bold;
+}
+
+/* CLOCK */
+#clock {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0284c7;
+  margin: 10px 0;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 10px;
+}

@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>EMS</h2>
+    <ul>
+      <li onclick="loadPage('dashboard')">Dashboard</li>
+      <li onclick="loadPage('employees')">Employees</li>
+      <li onclick="loadPage('leave')">Leave</li>
+      <li onclick="loadPage('attendance')">Attendance</li>
+      <li onclick="loadPage('policies')">Policies</li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main" id="mainContent"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
